@@ -46,7 +46,7 @@
     ],
     "bibtex": "@article{burchard2026harmes,\n  title={HARMES: A Multi-Modal Dataset for Wearable Human Activity Recognition with Motion, Environmental Sensing and Sound},\n  author={Burchard, Robin and Br{\\\"u}ckner, Pascal-Andr{\\'e} and Bock, Marius and Gall, J{\\\"u}rgen and Van Laerhoven, Kristof},\n  journal={arXiv preprint arXiv:2605.02596},\n  year={2026},\n  url={https://arxiv.org/abs/2605.02596}\n}",
     "doi": "10.48550/arxiv.2605.02596",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "openalex_id": "https://openalex.org/W7160246476",
     "citations": [
       {
@@ -71,6 +71,19 @@
         "venue": "Zenodo",
         "doi": "10.5281/zenodo.22017363",
         "url": "https://doi.org/10.5281/zenodo.22017363"
+      },
+      {
+        "title": "EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding",
+        "authors": [
+          "Saif Mahmud",
+          "Vineet Parikh",
+          "Bharath Hariharan",
+          "Cheng Zhang"
+        ],
+        "year": 2026,
+        "venue": "arXiv Preprint",
+        "doi": "10.48550/arxiv.2611.33565",
+        "url": "https://arxiv.org/abs/2611.33565"
       },
       {
         "title": "SmartADAPT-Net: Decision-Level Adaptation for Free-Living Smartwatch-Based Activities of Daily Living Recognition",

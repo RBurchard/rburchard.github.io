@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-29T12:52:59Z",
+  "updated_at": "2026-11-30T14:48:03Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
-  "count": 14,
-  "total_citations": 60,
+  "count": 15,
+  "total_citations": 62,
   "stats": {
-    "total_publications": 14,
-    "total_citations": 60,
+    "total_publications": 15,
+    "total_citations": 62,
     "h_index": 4,
-    "first_author_count": 7,
+    "first_author_count": 8,
     "equal_first_author_count": 1,
-    "unique_coauthors": 29,
+    "unique_coauthors": 30,
     "citations_by_year": [
       {
         "year": 2023,
@@ -26,7 +26,7 @@
       },
       {
         "year": 2026,
-        "count": 38
+        "count": 40
       }
     ]
   },
@@ -145,7 +145,7 @@
       "url": "https://arxiv.org/abs/2605.02596",
       "pdf_url": "https://arxiv.org/pdf/2605.02596",
       "abstract": "With each sensing modality exhibiting inherent strengths and limitations, multi-modal approaches for wearable Human Activity Recognition (HAR) are becoming increasingly relevant -- particularly for recognizing Activities of Daily Living (ADLs), where individual modalities often produce ambiguous signals for similar or complex activities. This work introduces HARMES, a multi-modal wearable dataset combining three wrist-recorded modalities: motion sensing via an Inertial Measurement Unit (IMU), atmospheric environmental sensors (humidity, temperature, and pressure), and audio. Collected from 20 participants performing household activities in their own homes, HARMES totals over 80 hours of recorded data, with approximately three hours of labeled activity data per participant across 15 ADL classes. To the best of our knowledge, HARMES is the first dataset to combine this particular sensor trio, and it is nearly six times larger than the previously largest wrist-inertial-acoustic HAR dataset. In an extensive benchmark, we evaluate cross-subject generalization and conduct an ablation study revealing that modality contributions are activity-dependent and can provide complementary value, particularly for activities that are ambiguous from motion data alone. HARMES is freely available at Zenodo, alongside example code for loading the dataset and training models on GitHub.",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "source": "openalex",
       "openalex_id": "https://openalex.org/W7160246476",
       "openalex_ids": [
@@ -176,6 +176,19 @@
           "venue": "Zenodo",
           "doi": "10.5281/zenodo.22017363",
           "url": "https://doi.org/10.5281/zenodo.22017363"
+        },
+        {
+          "title": "EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding",
+          "authors": [
+            "Saif Mahmud",
+            "Vineet Parikh",
+            "Bharath Hariharan",
+            "Cheng Zhang"
+          ],
+          "year": 2026,
+          "venue": "arXiv Preprint",
+          "doi": "10.48550/arxiv.2611.33565",
+          "url": "https://arxiv.org/abs/2611.33565"
         },
         {
           "title": "SmartADAPT-Net: Decision-Level Adaptation for Free-Living Smartwatch-Based Activities of Daily Living Recognition",
@@ -522,7 +535,7 @@
             "Duarte Folgado",
             "Ricardo Santos",
             "Maria Russo",
-            "Vânia Guimarães",
+            "Vânia Guimar�ães",
             "Hugo Filipe Silveira Gamboa",
             "Inês Sousa"
           ],
@@ -815,6 +828,52 @@
           "venue": "Institutional Repositories DataBase (IRDB)",
           "doi": "",
           "url": "https://kyutech.repo.nii.ac.jp/records/2001896"
+        }
+      ]
+    },
+    {
+      "title": "OCDetect - A Real-World Dataset to Detect Handwashing in Daily-Life using Wrist Motion Data from Wearables",
+      "year": 2023,
+      "authors": [
+        "Robin Burchard",
+        "Kristina Kirsten",
+        "Marcel Miché",
+        "Scholl, Phillip",
+        "Bert Arnrich",
+        "Van Laerhoven, Kristof",
+        "Roselind Lieb",
+        "Karina Wahl"
+      ],
+      "venue": "Zenodo",
+      "type": "conference-paper",
+      "doi": "10.5281/zenodo.10138158",
+      "url": "https://doi.org/10.5281/zenodo.10138158",
+      "pdf_url": "https://doi.org/10.5281/zenodo.10138158",
+      "abstract": "Handwashing detection is a relevant research topic with applications in healthcare and professional environments. While usually related to hygiene improvement, handwashing detection could also be used to support individuals with obsessive-compulsive disorder (OCD). For these individuals, compulsive, long, and frequent handwashing has a negative impact. An automated system could spot compulsive handwashing in real-time and augment the therapy process. No activity recognition datasets containing in-the-wild-recorded compulsive handwashing are available. With this work, we present the OCDetect Dataset, the first dataset with unscripted, compulsive handwashing. It contains recordings from inertial measurement units (IMUs) of 22 participants over 28 days, with ~3000 recorded hand washes. For each hand wash, we supply its user-annotated kind (compulsive / routine). We provide an overview of related datasets and describe the recording, cleaning, labeling, and final features of our dataset. We reach a maximum F1 score of 0.77 (avg.: 0.33, chance level: 0.03) when spotting handwashing from all background activities on unseen participants. Our dataset and code for the reproduction of our results are publicly available.",
+      "cited_by_count": 1,
+      "source": "openalex",
+      "openalex_id": "https://openalex.org/W4393883871",
+      "openalex_ids": [
+        "W4393883871"
+      ],
+      "bibtex": "@inproceedings{burchard2023ocdetect,\n  title = {OCDetect - A Real-World Dataset to Detect Handwashing in Daily-Life using Wrist Motion Data from Wearables},\n  author = {Robin Burchard and Kristina Kirsten and Marcel Miché and Scholl, Phillip and Bert Arnrich and Van Laerhoven, Kristof and Roselind Lieb and Karina Wahl},\n  year = {2023},\n  booktitle = {Zenodo},\n  doi = {10.5281/zenodo.10138158},\n}",
+      "citations": [
+        {
+          "title": "A Real-World Dataset for detecting Handwashing in daily Life using Wrist Motion Data from Wearables",
+          "authors": [
+            "Robin Burchard",
+            "Kristina Kirsten",
+            "Marcel Miché",
+            "Philipp Scholl",
+            "Bert Arnrich",
+            "Kristof Van Laerhoven",
+            "Roselind Lieb",
+            "Karina Wahl"
+          ],
+          "year": 2026,
+          "venue": "Scientific Data",
+          "doi": "10.1038/s41597-026-06698-2",
+          "url": "https://doi.org/10.1038/s41597-026-06698-2"
         }
       ]
     },
