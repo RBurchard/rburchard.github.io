@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:56:10Z",
+  "updated_at": "2026-12-05T12:51:28Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
   "count": 15,
@@ -805,7 +805,7 @@
           "title": "Detecting Informative Channels: ActionFormer",
           "authors": [
             "Kunpeng Zhao",
-            "Miyazaki, Asahi",
+            "Asahi Miyazaki",
             "Tsuyoshi Okita"
           ],
           "year": 2025,
