@@ -162,7 +162,7 @@
     ],
     "doi": "10.1038/s41597-026-06698-2",
     "bibtex": "@article{burchard2026real,\n  title = {A Real-World Dataset for detecting Handwashing in daily Life using Wrist Motion Data from Wearables},\n  author = {Robin Burchard and Kristina Kirsten and Marcel Miché and Philipp Scholl and Bert Arnrich and Kristof Van Laerhoven and Roselind Lieb and Karina Wahl},\n  year = {2026},\n  journal = {Scientific Data},\n  doi = {10.1038/s41597-026-06698-2},\n}",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "openalex_id": "https://openalex.org/W7128049743",
     "citations": [
       {
@@ -195,6 +195,16 @@
         "venue": "arXiv Preprint",
         "doi": "10.48550/arxiv.2610.19481",
         "url": "https://arxiv.org/abs/2610.19481"
+      },
+      {
+        "title": "Personal ubiquitous sensing for clinical mental health monitoring",
+        "authors": [
+          "Kristina Kirsten"
+        ],
+        "year": 2026,
+        "venue": "publish.UP (University of Potsdam)",
+        "doi": "10.25932/publishup-71432",
+        "url": "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/71432"
       },
       {
         "title": "SmartADAPT-Net: Decision-Level Adaptation for Free-Living Smartwatch-Based Activities of Daily Living Recognition",
