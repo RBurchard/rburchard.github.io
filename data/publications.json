@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:44:02Z",
+  "updated_at": "2026-12-18T10:15:20Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
   "count": 15,
@@ -10,7 +10,7 @@
     "h_index": 4,
     "first_author_count": 8,
     "equal_first_author_count": 1,
-    "unique_coauthors": 30,
+    "unique_coauthors": 31,
     "citations_by_year": [
       {
         "year": 2023,
@@ -455,7 +455,7 @@
             "Robin Burchard",
             "Kristina Kirsten",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Bert Arnrich",
             "Kristof Van Laerhoven",
             "Roselind Lieb",
@@ -662,7 +662,7 @@
         "Robin Burchard",
         "Olesya Bauer",
         "Marcel Miché",
-        "Philipp Scholl",
+        "Philipp Marcel Scholl",
         "Karina Wahl",
         "Roselind Lieb",
         "Kristof Van Laerhoven",
@@ -680,7 +680,7 @@
       ],
       "openalex_id": "https://openalex.org/W4407275296",
       "cited_by_count": 4,
-      "bibtex": "@inproceedings{kirsten2025supervised,\n  title = {The Supervised Learning Dilemma: Lessons Learned from a Study in-the-Wild},\n  author = {Kristina Kirsten and Robin Burchard and Olesya Bauer and Marcel Miché and Philipp Scholl and Karina Wahl and Roselind Lieb and Kristof Van Laerhoven and Bert Arnrich},\n  year = {2025},\n  booktitle = {Lecture Notes in Computer Science (Springer)},\n  doi = {10.1007/978-3-031-80856-2_12},\n}",
+      "bibtex": "@inproceedings{kirsten2025supervised,\n  title = {The Supervised Learning Dilemma: Lessons Learned from a Study in-the-Wild},\n  author = {Kristina Kirsten and Robin Burchard and Olesya Bauer and Marcel Miché and Philipp Marcel Scholl and Karina Wahl and Roselind Lieb and Kristof Van Laerhoven and Bert Arnrich},\n  year = {2025},\n  booktitle = {Lecture Notes in Computer Science (Springer)},\n  doi = {10.1007/978-3-031-80856-2_12},\n}",
       "abstract": "The increasing popularity of conducting studies in real-life settings, known as “studies in-the-wild”, is a valuable addition to the traditional controlled clinical trials. These studies enable the observation of long-term effects and account for the complex influences of everyday life. Body-worn sensors facilitate the continuous and unobtrusive collection of motion data in its user’s natural, everyday life environment. However, studies in-the-wild require careful planning regarding equipment usability, accessibility, and the creation of efficient study protocols to maximize the quality and output of the collected data. This paper presents insights from our recent study on compulsive handwashing, highlighting the challenges and strategies in study design, implementation, and label acquisition in order to perform supervised machine learning. We present approaches as well as the benefits and limitations of annotating data retrospectively so that participants are impacted minimally during the study. Finally, we list our learning and insights for upcoming studies of that kind.",
       "citations": [
         {
@@ -904,7 +904,7 @@
             "Robin Burchard",
             "Kristina Kirsten",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Bert Arnrich",
             "Kristof Van Laerhoven",
             "Roselind Lieb",
@@ -959,7 +959,7 @@
             "Robin Burchard",
             "Kristina Kirsten",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Bert Arnrich",
             "Kristof Van Laerhoven",
             "Roselind Lieb",
@@ -999,7 +999,7 @@
             "Anastasia Gaidareva",
             "R. Kumar Verma",
             "Rupali Bhardwaj",
-            "Olga Martynova"
+            "Olga V. Martynova"
           ],
           "year": 2026,
           "venue": "Frontiers in Psychiatry",
@@ -1142,7 +1142,7 @@
             "Robin Burchard",
             "Olesya Bauer",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Karina Wahl",
             "Roselind Lieb",
             "Kristof Van Laerhoven",
@@ -1171,7 +1171,7 @@
       "year": 2023,
       "authors": [
         "Robin Burchard",
-        "Philipp Scholl",
+        "Philipp Marcel Scholl",
         "Roselind Lieb",
         "Kristof Van Laerhoven",
         "Karina Wahl"
@@ -1189,7 +1189,7 @@
       "abstract": "The automatic detection of hand washing has numerous applications in work and medical environments. Checking the compliance with hygiene standard in hospitals, or personal hygiene support are examples thereof. However, hand-washing can also become pathological and is a symptom of the obsessive-compulsive disorder (OCD) spectrum. Individuals suffering from OCD are compelled to wash their hands often to the extent of harming themselves. Automatically spotting compulsive hand-washing throughout the day can assist therapeutic interventions by augmenting the on-going monitoring of compulsions. Based on this the therapist can gauge the efficacy of the chosen interventions. We present WashSpot, a neural-network based method to spot (compulsive) hand-washing on commercially available Smartwatches using inertial motion sensor data.",
       "openalex_id": "https://openalex.org/W4366967150",
       "cited_by_count": 13,
-      "bibtex": "@inproceedings{burchard2023washspot,\n  title = {WashSpot: Real-Time Spotting and Detection of Enacted Compulsive Hand Washing with Wearable Devices},\n  author = {Robin Burchard and Philipp Scholl and Roselind Lieb and Kristof Van Laerhoven and Karina Wahl},\n  year = {2023},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3544793.3563428},\n}",
+      "bibtex": "@inproceedings{burchard2023washspot,\n  title = {WashSpot: Real-Time Spotting and Detection of Enacted Compulsive Hand Washing with Wearable Devices},\n  author = {Robin Burchard and Philipp Marcel Scholl and Roselind Lieb and Kristof Van Laerhoven and Karina Wahl},\n  year = {2023},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3544793.3563428},\n}",
       "citations": [
         {
           "title": "A Real-World Dataset for detecting Handwashing in daily Life using Wrist Motion Data from Wearables",
@@ -1197,7 +1197,7 @@
             "Robin Burchard",
             "Kristina Kirsten",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Bert Arnrich",
             "Kristof Van Laerhoven",
             "Roselind Lieb",
@@ -1322,7 +1322,7 @@
             "Robin Burchard",
             "Olesya Bauer",
             "Marcel Miché",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Karina Wahl",
             "Roselind Lieb",
             "Kristof Van Laerhoven",
@@ -1365,7 +1365,7 @@
           "title": "Real-time detection of obsessive-compulsive hand washing with wearables: Research procedure, usefulness and discriminative performance",
           "authors": [
             "Karina Wahl",
-            "Philipp Scholl",
+            "Philipp Marcel Scholl",
             "Marcel Miché",
             "Silvan Wirth",
             "Robin Burchard",
