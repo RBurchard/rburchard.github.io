@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T10:57:25Z",
+  "updated_at": "2026-12-23T11:06:27Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
-  "count": 15,
-  "total_citations": 69,
+  "count": 18,
+  "total_citations": 71,
   "stats": {
-    "total_publications": 15,
-    "total_citations": 69,
+    "total_publications": 18,
+    "total_citations": 71,
     "h_index": 4,
-    "first_author_count": 8,
+    "first_author_count": 9,
     "equal_first_author_count": 1,
-    "unique_coauthors": 31,
+    "unique_coauthors": 36,
     "citations_by_year": [
       {
         "year": 2023,
@@ -26,7 +26,7 @@
       },
       {
         "year": 2026,
-        "count": 47
+        "count": 49
       }
     ]
   },
@@ -155,7 +155,7 @@
       "url": "https://arxiv.org/abs/2605.02596",
       "pdf_url": "https://arxiv.org/pdf/2605.02596",
       "abstract": "With each sensing modality exhibiting inherent strengths and limitations, multi-modal approaches for wearable Human Activity Recognition (HAR) are becoming increasingly relevant -- particularly for recognizing Activities of Daily Living (ADLs), where individual modalities often produce ambiguous signals for similar or complex activities. This work introduces HARMES, a multi-modal wearable dataset combining three wrist-recorded modalities: motion sensing via an Inertial Measurement Unit (IMU), atmospheric environmental sensors (humidity, temperature, and pressure), and audio. Collected from 20 participants performing household activities in their own homes, HARMES totals over 80 hours of recorded data, with approximately three hours of labeled activity data per participant across 15 ADL classes. To the best of our knowledge, HARMES is the first dataset to combine this particular sensor trio, and it is nearly six times larger than the previously largest wrist-inertial-acoustic HAR dataset. In an extensive benchmark, we evaluate cross-subject generalization and conduct an ablation study revealing that modality contributions are activity-dependent and can provide complementary value, particularly for activities that are ambiguous from motion data alone. HARMES is freely available at Zenodo, alongside example code for loading the dataset and training models on GitHub.",
-      "cited_by_count": 6,
+      "cited_by_count": 8,
       "source": "openalex",
       "openalex_id": "https://openalex.org/W7160246476",
       "openalex_ids": [
@@ -199,6 +199,28 @@
           "venue": "arXiv Preprint",
           "doi": "10.48550/arxiv.2611.33565",
           "url": "https://arxiv.org/abs/2611.33565"
+        },
+        {
+          "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
+          "authors": [
+            "Yenho Chen",
+            "Maxwell A. Xu",
+            "Christopher Rozell"
+          ],
+          "year": 2026,
+          "venue": "arXiv Preprint",
+          "doi": "10.48550/arxiv.2612.35302",
+          "url": "https://arxiv.org/abs/2612.35302"
+        },
+        {
+          "title": "Metrological Assessment of the Edge-AI Systems for Wearable Human Activity Recognition Under Extreme and Resource-Constrained Conditions",
+          "authors": [
+            "Ryszard Błażej"
+          ],
+          "year": 2026,
+          "venue": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)",
+          "doi": "10.1145/3798063.3836740",
+          "url": "https://doi.org/10.1145/3798063.3836740"
         },
         {
           "title": "SmartADAPT-Net: Decision-Level Adaptation for Free-Living Smartwatch-Based Activities of Daily Living Recognition",
@@ -292,6 +314,81 @@
           "url": "https://arxiv.org/abs/2605.02596"
         }
       ]
+    },
+    {
+      "title": "Reproduce: The First Workshop on Reproducible Methods for Wearable Sensing and Ubiquitous Computing",
+      "year": 2026,
+      "authors": [
+        "Robin Burchard",
+        "Ricarda Link",
+        "Marius Bock",
+        "Bin Guo",
+        "Flora D. Salim",
+        "Kristof Van Laerhoven"
+      ],
+      "venue": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)",
+      "type": "conference-paper",
+      "doi": "10.1145/3798063.3839749",
+      "url": "https://doi.org/10.1145/3798063.3839749",
+      "pdf_url": "https://doi.org/10.1145/3798063.3839749",
+      "source": "orcid",
+      "put_code": 237668050,
+      "openalex_ids": [
+        "W7253946344"
+      ],
+      "openalex_id": "https://openalex.org/W7253946344",
+      "cited_by_count": 0,
+      "bibtex": "@inproceedings{burchard2026reproduce,\n  title = {Reproduce: The First Workshop on Reproducible Methods for Wearable Sensing and Ubiquitous Computing},\n  author = {Robin Burchard and Ricarda Link and Marius Bock and Bin Guo and Flora D. Salim and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3839749},\n}",
+      "abstract": "",
+      "citations": []
+    },
+    {
+      "title": "Reproducing HAR Models: Code Implementation and Evaluation Hurdles",
+      "year": 2026,
+      "authors": [
+        "Sinan Pourazari",
+        "Robin Burchard",
+        "Kristof Van Laerhoven"
+      ],
+      "venue": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)",
+      "type": "conference-paper",
+      "doi": "10.1145/3798063.3837379",
+      "url": "https://doi.org/10.1145/3798063.3837379",
+      "pdf_url": "https://doi.org/10.1145/3798063.3837379",
+      "source": "orcid",
+      "put_code": 237668051,
+      "openalex_ids": [
+        "W7253960964"
+      ],
+      "openalex_id": "https://openalex.org/W7253960964",
+      "cited_by_count": 0,
+      "bibtex": "@inproceedings{pourazari2026reproducing,\n  title = {Reproducing HAR Models: Code Implementation and Evaluation Hurdles},\n  author = {Sinan Pourazari and Robin Burchard and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3837379},\n}",
+      "abstract": "",
+      "citations": []
+    },
+    {
+      "title": "Semi-Automated Reproduction of IMWUT Research Results using Human-in-the-Loop LLM Prompting",
+      "year": 2026,
+      "authors": [
+        "Felix Schneider",
+        "Robin Burchard",
+        "Kristof Van Laerhoven"
+      ],
+      "venue": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)",
+      "type": "conference-paper",
+      "doi": "10.1145/3798063.3837376",
+      "url": "https://doi.org/10.1145/3798063.3837376",
+      "pdf_url": "https://doi.org/10.1145/3798063.3837376",
+      "source": "orcid",
+      "put_code": 237668052,
+      "openalex_ids": [
+        "W7253998467"
+      ],
+      "openalex_id": "https://openalex.org/W7253998467",
+      "cited_by_count": 0,
+      "bibtex": "@inproceedings{schneider2026semi,\n  title = {Semi-Automated Reproduction of IMWUT Research Results using Human-in-the-Loop LLM Prompting},\n  author = {Felix Schneider and Robin Burchard and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3837376},\n}",
+      "abstract": "",
+      "citations": []
     },
     {
       "title": "Enhancing Wearable Tap Water Audio Detection Through Subclass Annotation in the HD-Epic Dataset",
@@ -862,7 +959,7 @@
             "剛 大北",
             "57196004948",
             "100001145",
-            "Miyazaki, Asahi"
+            "Asahi Miyazaki"
           ],
           "year": 2025,
           "venue": "Institutional Repositories DataBase (IRDB)",
