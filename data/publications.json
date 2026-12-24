@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:06:27Z",
+  "updated_at": "2026-12-24T11:07:40Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
   "count": 18,
@@ -336,10 +336,10 @@
       "openalex_ids": [
         "W7253946344"
       ],
+      "abstract": "The reproducibility of research in wearable and ubiquitous computing is increasingly important as studies become more complex, relying on diverse sensors, datasets, and machine learning pipelines. Reproducible methods are necessary to ensure steady advances in the field by allowing researchers to verify and build upon previously published work by their peers. Sometimes, works are published entirely without code, forcing the interested reader to re-implement algorithms according to natural language descriptions. While researchers at ISWC/UbiComp oftentimes aim to share code and data used for their research, awareness should still be raised for the common pitfalls of reproducibility. This workshop aims to bring together researchers, practitioners, and tool developers to share methods, tools, and best practices that make UbiComp research more transparent, verifiable, and reusable. We want to discuss these methods positively, hoping to help guide the community towards better reproducibility.",
       "openalex_id": "https://openalex.org/W7253946344",
       "cited_by_count": 0,
       "bibtex": "@inproceedings{burchard2026reproduce,\n  title = {Reproduce: The First Workshop on Reproducible Methods for Wearable Sensing and Ubiquitous Computing},\n  author = {Robin Burchard and Ricarda Link and Marius Bock and Bin Guo and Flora D. Salim and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3839749},\n}",
-      "abstract": "",
       "citations": []
     },
     {
@@ -360,10 +360,10 @@
       "openalex_ids": [
         "W7253960964"
       ],
+      "abstract": "The fast-paced advancement of deep learning architectures for Human Activity Recognition (HAR) has highlighted ongoing challenges regarding computational reproducibility. While major ubiquitous computing venues now emphasize open-source mandates, the functional reproducibility of these released repositories often remains unverified. In this paper, we conduct an empirical review of five proposed HAR frameworks (TinierHAR, MobHAR, ContrastSense, STMAE, and GILE), attempting to replicate their reported evaluation metrics using the authors' provided codebases. Our reproduction efforts highlight recurrent technical hurdles within these selected frameworks that complicate independent verification. Across the evaluated repositories, we identified four common issues: incomplete dependency and environment documentation, structurally rigid codebases reliant on hardcoded parameters, discrepancies between published claims and codebase defaults, and the release of partial or unfinished code. By detailing the specific implementation barriers and necessary code modifications for each framework, we aim to bridge the observed gap between theoretical methodological claims and practical execution. We conclude that establishing a reliable foundation for future HAR research involves moving beyond treating source code as a static post-publication artifact, and instead prioritizing transparent dependency management, adaptable data pipelines, and consistent alignment between published manuscripts and their accompanying code.",
       "openalex_id": "https://openalex.org/W7253960964",
       "cited_by_count": 0,
       "bibtex": "@inproceedings{pourazari2026reproducing,\n  title = {Reproducing HAR Models: Code Implementation and Evaluation Hurdles},\n  author = {Sinan Pourazari and Robin Burchard and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3837379},\n}",
-      "abstract": "",
       "citations": []
     },
     {
@@ -384,10 +384,10 @@
       "openalex_ids": [
         "W7253998467"
       ],
+      "abstract": "Reproducing computational research results is an important aspect of scientific progress, as it allows researchers not only to validate the findings, but also to build upon each other's work. With the recent trend of publishing more and more code and data alongside the research results, reproduction has become easier. However, reproducing the results is not always straightforward, not even with all code and data being available, as authors sometimes publish repositories with missing, incorrect, or incomplete instructions. Manually reconstructing these instructions from the available code requires substantial effort. In this work, we demonstrate and make available a pipeline for semi-automated reproduction of research results using an interactive, human-in-the-loop LLM framework. We validate the framework on 21 IMWUT publications, with mixed results.",
       "openalex_id": "https://openalex.org/W7253998467",
       "cited_by_count": 0,
       "bibtex": "@inproceedings{schneider2026semi,\n  title = {Semi-Automated Reproduction of IMWUT Research Results using Human-in-the-Loop LLM Prompting},\n  author = {Felix Schneider and Robin Burchard and Kristof Van Laerhoven},\n  year = {2026},\n  booktitle = {ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)},\n  doi = {10.1145/3798063.3837376},\n}",
-      "abstract": "",
       "citations": []
     },
     {
