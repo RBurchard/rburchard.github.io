@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:51:30Z",
+  "updated_at": "2027-01-01T12:04:09Z",
   "orcid": "0000-0002-4130-5287",
   "openalex_id": "A5084607935",
   "count": 18,
@@ -977,7 +977,7 @@
         "Marcel Miché",
         "Scholl, Phillip",
         "Bert Arnrich",
-        "Van Laerhoven, Kristof",
+        "Kristof Van Laerhoven",
         "Roselind Lieb",
         "Karina Wahl"
       ],
@@ -993,7 +993,7 @@
       "openalex_ids": [
         "W4393883871"
       ],
-      "bibtex": "@inproceedings{burchard2023ocdetect,\n  title = {OCDetect - A Real-World Dataset to Detect Handwashing in Daily-Life using Wrist Motion Data from Wearables},\n  author = {Robin Burchard and Kristina Kirsten and Marcel Miché and Scholl, Phillip and Bert Arnrich and Van Laerhoven, Kristof and Roselind Lieb and Karina Wahl},\n  year = {2023},\n  booktitle = {Zenodo},\n  doi = {10.5281/zenodo.10138158},\n}",
+      "bibtex": "@inproceedings{burchard2023ocdetect,\n  title = {OCDetect - A Real-World Dataset to Detect Handwashing in Daily-Life using Wrist Motion Data from Wearables},\n  author = {Robin Burchard and Kristina Kirsten and Marcel Miché and Scholl, Phillip and Bert Arnrich and Kristof Van Laerhoven and Roselind Lieb and Karina Wahl},\n  year = {2023},\n  booktitle = {Zenodo},\n  doi = {10.5281/zenodo.10138158},\n}",
       "citations": [
         {
           "title": "A Real-World Dataset for detecting Handwashing in daily Life using Wrist Motion Data from Wearables",
